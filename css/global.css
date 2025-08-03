@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: auto;
+  padding: 50px;
+}
+
+ul li {
+  list-style: none;
+}/*# sourceMappingURL=global.css.map */

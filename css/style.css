@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: auto;
+  padding: 50px;
+}
+
+ul li {
+  list-style: none;
+}
+
+body form #btns:hover {
+  background-color: chocolate;
+  color: white;
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+body {
+  background-color: rgb(242, 196, 163);
+}
+body form {
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  background-color: chocolate;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+body form #todo {
+  padding: 10px;
+  width: 60%;
+  border: none;
+  outline: rgb(156, 75, 18);
+  border-radius: 20px;
+  color: rgb(156, 75, 18);
+}
+body form #todo::-moz-placeholder {
+  color: rgb(156, 75, 18);
+}
+body form #todo::placeholder {
+  color: rgb(156, 75, 18);
+}
+body form #btns {
+  border-radius: 20px;
+  padding: 20px;
+  border: none;
+  color: rgb(156, 75, 18);
+  border: 1px solid chocolate;
+  transition: all, 0.5s;
+}
+body #todoList {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  width: 100%;
+  justify-content: space-around;
+  gap: 20px 0;
+}
+body #todoList .divbox {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: chocolate;
+  padding: 20px;
+  border-radius: 20px;
+  color: rgb(254, 250, 247);
+}
+body #todoList .divbox .changebtn {
+  cursor: pointer;
+}
+body #todoList .divbox .changeinput {
+  padding: 5px;
+  width: 20%;
+  border: none;
+  outline: rgb(156, 75, 18);
+  border-radius: 20px;
+  color: rgb(156, 75, 18);
+}
+body #todoList .divbox .changeinput::-moz-placeholder {
+  color: rgb(156, 75, 18);
+}
+body #todoList .divbox .changeinput::placeholder {
+  color: rgb(156, 75, 18);
+}
+body #todoList .divbox .close {
+  border: 1px solid rgb(156, 75, 18);
+  padding: 10px;
+  border-radius: 10px;
+  transition: all, 0.5s;
+}
+body #todoList .divbox .close:hover {
+  cursor: pointer;
+  background-color: rgb(254, 250, 247);
+  color: rgb(156, 75, 18);
+}/*# sourceMappingURL=style.css.map */
